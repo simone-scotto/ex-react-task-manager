@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: rgb(93, 93, 237);
+    padding: 2rem 1rem;
+    
+    
+}
+ .navbar > a {
+    text-decoration: none;
+    color: white;
+    margin-left: 2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 15px;
+    
+   
+ }
+
+
+ .navbar > a:hover {
+    
+    background-color: green;
+ }
+
+ .tasklist, .add_task, .task_details {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+ }
+
+
+/* TABELLA */
+
+table {
+    width: 800px;
+}
+
+td {
+    padding: 1rem;
+    text-align: center;
+    
+}
+td > a {
+    text-decoration: none;
+    color: currentColor;
+}
+
+/* status color */
+
+.todo {
+    background-color: rgb(213, 74, 74);
+}
+
+.doing {
+    background-color: rgb(207, 207, 45);
+}
+
+.done {
+    background-color: rgb(4, 171, 4);
+}
+
+
+/* MODAL */
+
+.overlay {
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.modal {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.order {
+    cursor: pointer;
+}
+
+.wide {
+    width: 100%;
+}
+
+.form_update {
+    width: 80%;
+    text-align: center;
+}
